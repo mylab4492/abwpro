@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0070f7" />
+    <meta name="description" content="Find a local ABW partner by city or PIN code." />
+    <title>Find a partner — ABW Pro</title>
+    <link rel="icon" href="assets/forward-mark.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header id="header">
+      <div class="wrap nav">
+        <a class="brand" href="index.html" aria-label="ABW Pro home"
+          ><img src="assets/abw-logo.png" alt="ABW — A Better World" /><span class="brand-label"
+            >COMPANY<br />&amp; PARTNERS</span
+          ></a
+        ><button class="menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span>
+        </button>
+        <nav id="main-nav" class="nav-links" aria-label="Main navigation">
+          <a href="company.html">Our company</a><a href="club.html">ABW Pro Club</a
+          ><a href="partners.html" class="active" aria-current="page">Find a partner</a
+          ><a href="catalogue.html" class="btn">Catalogue</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page content -->
+    <main id="main" tabindex="-1">
+      <section class="page-intro">
+        <div class="wrap">
+          <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Find a partner</div>
+          <div class="intro-row">
+            <div>
+              <span class="eyebrow">Find a partner</span>
+              <h1>Find a local ABW partner.</h1>
+              <p class="lede">Search by city or PIN code to contact an ABW partner near you.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap directory-page">
+        <div class="dir-search">
+          <form id="partner-search-form">
+            <label class="searchbox"
+              ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 21l-5-5 M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"></path></svg
+              ><input
+                id="partner-search"
+                aria-label="City or PIN code"
+                type="search"
+                placeholder="City or PIN code"
+                value=""
+            /></label>
+            <select aria-label="Partner role" id="partner-role">
+              <option value="All roles" selected="">All roles</option>
+              <option value="Distributor">Distributor</option>
+              <option value="Dealer">Dealer</option>
+              <option value="Retailer">Retail Partner</option>
+              <option value="Representative">Representative</option>
+            </select>
+            <button class="btn" type="submit">Find partners</button>
+          </form>
+          <div class="dir-cities">
+            <button type="button" id="locate">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path>
+              </svg>
+              Use my location
+            </button>
+            <button type="button" class="city-button" data-city="Mumbai">Mumbai</button
+            ><button type="button" class="city-button" data-city="Pune">Pune</button
+            ><button type="button" class="city-button" data-city="New Delhi">New Delhi</button
+            ><button type="button" class="city-button" data-city="Bengaluru">Bengaluru</button
+            ><button type="button" class="city-button" data-city="Hyderabad">Hyderabad</button
+            ><button type="button" class="city-button" data-city="Ahmedabad">Ahmedabad</button>
+          </div>
+          <p id="dir-location" role="status"></p>
+        </div>
+        <p class="fine">Sample directory · Names, numbers and addresses are placeholders.</p>
+        <div id="partner-results">
+          <div class="dir-group" id="partner-list">
+            <article class="partner-card" data-city="ahmedabad" data-pin="380015" data-role="Retailer">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Ahmedabad Electronics</h3>
+                <span class="badge">Retail Partner</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Ahmedabad · 380015
+              </div>
+              <p class="fine">Sample Centre, Satellite</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 98XXX XX118</b><br />sample8@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20Centre%2C%20Satellite%2C%20Ahmedabad%2C%20380015%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="bengaluru" data-pin="560001" data-role="Dealer">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Garden City Electronics</h3>
+                <span class="badge">Dealer</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Bengaluru · 560001
+              </div>
+              <p class="fine">Sample Plaza, MG Road</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 98XXX XX116</b><br />sample6@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20Plaza%2C%20MG%20Road%2C%20Bengaluru%2C%20560001%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="bengaluru" data-pin="560001" data-role="Representative">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Bengaluru Representative</h3>
+                <span class="badge">Representative</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Bengaluru · 560001
+              </div>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal"><b>+91 XXXXX XXXXX</b></div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="hyderabad" data-pin="500001" data-role="Dealer">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Hyderabad Sales</h3>
+                <span class="badge">Dealer</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Hyderabad · 500001
+              </div>
+              <p class="fine">Sample Arcade, Abids</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 98XXX XX117</b><br />sample7@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20Arcade%2C%20Abids%2C%20Hyderabad%2C%20500001%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="mumbai" data-pin="400064" data-role="Distributor">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Coastal Distribution</h3>
+                <span class="badge">Distributor</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Mumbai · 400064
+              </div>
+              <p class="fine">Sample Trade Centre, Malad West</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 98XXX XX110</b><br />sample0@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20Trade%20Centre%2C%20Malad%20West%2C%20Mumbai%2C%20400064%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="mumbai" data-pin="400064" data-role="Dealer">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Mumbai Partner</h3>
+                <span class="badge">Dealer</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Mumbai · 400064
+              </div>
+              <p class="fine">Sample office address · Malad West, Mumbai</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 98XXX XX101</b><br />mumbai@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20office%20address%20%C2%B7%20Malad%20West%2C%20Mumbai%2C%20Mumbai%2C%20400064%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="mumbai" data-pin="400050" data-role="Dealer">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Harbour Electronics</h3>
+                <span class="badge">Dealer</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Mumbai · 400050
+              </div>
+              <p class="fine">Sample Plaza, Bandra West</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 98XXX XX112</b><br />sample2@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20Plaza%2C%20Bandra%20West%2C%20Mumbai%2C%20400050%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="mumbai" data-pin="400064" data-role="Retailer">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Westside Electronics</h3>
+                <span class="badge">Retail Partner</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Mumbai · 400064
+              </div>
+              <p class="fine">Sample Arcade, Malad West</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 98XXX XX111</b><br />sample1@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20Arcade%2C%20Malad%20West%2C%20Mumbai%2C%20400064%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="mumbai" data-pin="400095" data-role="Representative">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Mumbai Representative</h3>
+                <span class="badge">Representative</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Mumbai · 400095
+              </div>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal"><b>+91 97XXX XX102</b></div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="new delhi" data-pin="110001" data-role="Distributor">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Delhi Partner</h3>
+                <span class="badge">Distributor</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >New Delhi · 110001
+              </div>
+              <p class="fine">Sample office address · Central Delhi</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 XXXXX XXXXX</b>
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20office%20address%20%C2%B7%20Central%20Delhi%2C%20New%20Delhi%2C%20110001%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="new delhi" data-pin="110001" data-role="Retailer">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Capital Electronics</h3>
+                <span class="badge">Retail Partner</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >New Delhi · 110001
+              </div>
+              <p class="fine">Sample Arcade, Connaught Place</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 98XXX XX115</b><br />sample5@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20Arcade%2C%20Connaught%20Place%2C%20New%20Delhi%2C%20110001%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="pune" data-pin="411001" data-role="Dealer">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Pune Sales</h3>
+                <span class="badge">Dealer</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Pune · 411001
+              </div>
+              <p class="fine">Sample Centre, Camp</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 98XXX XX113</b><br />sample3@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20Centre%2C%20Camp%2C%20Pune%2C%20411001%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="pune" data-pin="411001" data-role="Retailer">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Pune Retail Partner</h3>
+                <span class="badge">Retail Partner</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Pune · 411001
+              </div>
+              <p class="fine">Sample showroom address · Camp, Pune</p>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal">
+                  <b>+91 XXXXX XXXXX</b><br />pune@example.com
+                  <div class="dir-actions">
+                    <a
+                      href="https://www.google.com/maps/dir/?api=1&amp;destination=Sample%20showroom%20address%20%C2%B7%20Camp%2C%20Pune%2C%20Pune%2C%20411001%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Directions</a
+                    >
+                  </div>
+                </div>
+              </details>
+            </article>
+            <article class="partner-card" data-city="pune" data-pin="411004" data-role="Representative">
+              <div class="partner-top">
+                <h3 class="partner-title">Sample Deccan Representative</h3>
+                <span class="badge">Representative</span>
+              </div>
+              <div class="partner-location">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg
+                >Pune · 411004
+              </div>
+              <details>
+                <summary><span>View contact details</span><span>Hide contact details</span></summary>
+                <div class="contact-reveal"><b>+91 98XXX XX114</b><br />sample4@example.com</div>
+              </details>
+            </article>
+          </div>
+          <div class="dir-empty" id="no-partners" hidden>
+            <h2>No matching partners</h2>
+            <p>Contact ABW for help finding a partner in your area.</p>
+            <a class="btn" href="contact.html">Contact ABW</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" aria-label="ABW Pro home"
+              ><img src="assets/abw-logo.png" alt="ABW — A Better World"
+            /></a>
+            <p>Thoughtful technology.<br />Dependable partnerships.<br />A better world.</p>
+            <div class="abw-social" role="group" aria-label="Social media previews">
+              <button type="button" data-social="Instagram" aria-label="Instagram preview" title="Instagram (preview)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4.2"></circle>
+                  <circle cx="17.4" cy="6.7" r=".55"></circle>
+                </svg></button
+              ><button type="button" data-social="LinkedIn" aria-label="LinkedIn preview" title="LinkedIn (preview)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M3 8h4v13H3zm6 0h4v1.8c2-3.4 8-3 8 2.9V21h-4v-7c0-3.6-4-3.6-4 0v7H9z"
+                  ></path>
+                  <circle cx="5" cy="4.5" r="1.5"></circle>
+                </svg></button
+              ><button type="button" data-social="YouTube" aria-label="YouTube preview" title="YouTube (preview)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="1.6" y="5" width="20.8" height="14" rx="4"></rect>
+                  <path d="M10 9v6l5-3z" fill="currentColor" stroke="none"></path>
+                </svg></button
+              ><button type="button" data-social="Facebook" aria-label="Facebook preview" title="Facebook (preview)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M14 22v-9h3l.6-3.6H14V7c0-1.1.5-1.6 1.8-1.6H18V2.2C17 2 16 2 15 2c-3.4 0-5.2 2-5.2 5v2.4H7V13h2.8v9z"
+                  ></path>
+                </svg></button
+              ><span role="status"></span>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Discover ABW</h4>
+            <a href="company.html">Our company</a><a href="catalogue.html">Product catalogue</a
+            ><a href="contact.html">Contact us</a>
+          </div>
+          <div class="footer-col">
+            <h4>Our network</h4>
+            <a href="club.html">ABW Pro Club</a><a href="apply.html">Become a partner</a
+            ><a href="partners.html">Find a partner</a>
+          </div>
+          <div class="footer-col">
+            <h4>Our promise</h4>
+            <p class="fine">Simplifying Tech.<br />Building Trust.</p>
+            <p class="fine" style="margin-top: 15px">Mumbai, India<br />English</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 ABW · A trading name of AB World.</span><span>Sample details for review</span>
+        </div>
+      </div>
+    </footer>
+    <button id="up" aria-label="Back to top" hidden></button>
+    <script src="js/site.js"></script>
+  </body>
+</html>

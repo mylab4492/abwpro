@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0070f7" />
+    <meta name="description" content="Apply to join the ABW Pro Club." />
+    <title>Become a partner — ABW Pro</title>
+    <link rel="icon" href="assets/forward-mark.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header id="header">
+      <div class="wrap nav">
+        <a class="brand" href="index.html" aria-label="ABW Pro home"
+          ><img src="assets/abw-logo.png" alt="ABW — A Better World" /><span class="brand-label"
+            >COMPANY<br />&amp; PARTNERS</span
+          ></a
+        ><button class="menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span>
+        </button>
+        <nav id="main-nav" class="nav-links" aria-label="Main navigation">
+          <a href="company.html">Our company</a><a href="club.html" class="active">ABW Pro Club</a
+          ><a href="partners.html">Find a partner</a><a href="catalogue.html" class="btn">Catalogue</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page content -->
+    <main id="main" tabindex="-1">
+      <section class="page-intro">
+        <div class="wrap">
+          <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Become a partner</div>
+          <div class="intro-row">
+            <div>
+              <span class="eyebrow">Become a partner</span>
+              <h1>Your next chapter<br />with ABW.</h1>
+              <p class="lede">Tell us about yourself, your business and the area you would like to serve.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section style="padding-bottom: 85px">
+        <div class="wrap form-layout">
+          <aside class="form-aside">
+            <span class="eyebrow">ABW PRO CLUB</span>
+            <h2>Let’s get to<br />know each other.</h2>
+            <p>Choose your preferred role. We’ll take you through the details that are relevant to you.</p>
+            <p class="fine" style="margin-top: 30px">
+              Every application is reviewed by ABW. Submitting one does not guarantee appointment or directory listing.
+            </p>
+          </aside>
+          <div class="form-panel" id="application-panel">
+            <!-- To receive applications, put your form service or server address in action="" -->
+            <form id="application-form" method="post" action="">
+              <section class="form-part">
+                <h2>How would you like to join?</h2>
+                <p>Select the role that best fits you.</p>
+                <div class="role-options">
+                  <div class="role-option">
+                    <input id="role-Representative" type="radio" name="role" value="Representative" required /><label
+                      for="role-Representative"
+                      ><strong>Representative</strong
+                      ><span
+                        >Work independently, without a physical shop. Introduce ABW solutions to customers in your
+                        area.</span
+                      ></label
+                    >
+                  </div>
+                  <div class="role-option">
+                    <input id="role-Retailer" type="radio" name="role" value="Retailer" required /><label
+                      for="role-Retailer"
+                      ><strong>Retail Partner</strong
+                      ><span>Bring ABW products to customers through your shop or showroom.</span></label
+                    >
+                  </div>
+                  <div class="role-option">
+                    <input id="role-Dealer" type="radio" name="role" value="Dealer" required /><label for="role-Dealer"
+                      ><strong>Dealer</strong
+                      ><span
+                        >Buy in bulk, hold stock and supply retail partners and representatives below the company’s
+                        MOQ.</span
+                      ></label
+                    >
+                  </div>
+                  <div class="role-option">
+                    <input id="role-Distributor" type="radio" name="role" value="Distributor" required /><label
+                      for="role-Distributor"
+                      ><strong>Distributor</strong
+                      ><span
+                        >Express your interest in distribution. The programme structure is being developed.</span
+                      ></label
+                    >
+                  </div>
+                </div>
+              </section>
+              <section class="form-part">
+                <h2>A few details about you.</h2>
+                <p>Your location helps us understand where you would like to build your ABW business.</p>
+                <div class="form-fields">
+                  <div class="field">
+                    <label for="f-name">Full name</label><input id="f-name" name="name" type="text" required />
+                  </div>
+                  <div class="field">
+                    <label for="f-mobile">Mobile / WhatsApp number</label
+                    ><input
+                      id="f-mobile"
+                      name="mobile"
+                      type="tel"
+                      required
+                      pattern="[+0-9 \(\)\-]{10,18}"
+                      title="Enter a valid mobile number"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="f-email">Email address <small>(optional)</small></label
+                    ><input id="f-email" name="email" type="email" />
+                  </div>
+                  <div class="field">
+                    <label for="f-city">City</label><input id="f-city" name="city" type="text" required />
+                  </div>
+                  <div class="field">
+                    <label for="f-state">State / Union territory</label
+                    ><input id="f-state" name="state" type="text" required />
+                  </div>
+                  <div class="field">
+                    <label for="f-pin">PIN code</label
+                    ><input
+                      id="f-pin"
+                      name="pin"
+                      type="text"
+                      required
+                      inputmode="numeric"
+                      pattern="[0-9]{6}"
+                      maxlength="6"
+                      title="Enter a six-digit Indian PIN code"
+                    />
+                  </div>
+                  <div class="field full">
+                    <label for="f-areas">Areas you would like to serve</label
+                    ><input id="f-areas" name="areas" type="text" required />
+                  </div>
+                </div>
+              </section>
+              <section class="form-part">
+                <h2>Your experience.</h2>
+                <p>A little context helps us have a more useful conversation with you.</p>
+                <div class="form-fields">
+                  <div class="field full">
+                    <label for="f-occupation">Current occupation / business</label
+                    ><input id="f-occupation" name="occupation" type="text" required />
+                  </div>
+                  <div class="field full">
+                    <label for="f-experience">Relevant sales experience</label
+                    ><textarea id="f-experience" name="experience" required></textarea>
+                  </div>
+                </div>
+                <fieldset id="business-fields" hidden disabled>
+                  <div class="form-fields">
+                    <div class="field">
+                      <label for="f-business">Business / shop name</label
+                      ><input id="f-business" name="business" type="text" required />
+                    </div>
+                    <div class="field">
+                      <label for="f-businessType">Business type</label
+                      ><input id="f-businessType" name="businessType" type="text" required />
+                    </div>
+                    <div class="field full">
+                      <label for="f-productsSold">Products currently sold</label
+                      ><input id="f-productsSold" name="productsSold" type="text" required />
+                    </div>
+                    <div class="field full">
+                      <label for="f-address">Shop / office address</label
+                      ><textarea id="f-address" name="address" required></textarea>
+                    </div>
+                    <div class="field">
+                      <label for="f-gstStatus">GST registration status</label
+                      ><select id="f-gstStatus" name="gstStatus" required>
+                        <option value="">Select</option>
+                        <option>Registered</option>
+                        <option>Not registered</option>
+                        <option>Registration in progress</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="f-gstin">GSTIN <small>(optional)</small></label
+                      ><input id="f-gstin" name="gstin" type="text" />
+                    </div>
+                    <div class="field full">
+                      <label for="f-website">Website / business profile link <small>(optional)</small></label
+                      ><input id="f-website" name="website" type="url" />
+                    </div>
+                  </div>
+                </fieldset>
+                <fieldset id="stock-fields" hidden disabled>
+                  <div class="form-fields">
+                    <div class="field">
+                      <label for="f-storage">Do you have space to hold stock?</label
+                      ><select id="f-storage" name="storage" required>
+                        <option value="">Select</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                        <option>Planning to arrange it</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="f-supply">Do you supply retail partners / sales partners?</label
+                      ><select id="f-supply" name="supply" required>
+                        <option value="">Select</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                      </select>
+                    </div>
+                    <div class="field">
+                      <label for="f-budget">Initial stocking budget <small>(optional)</small></label
+                      ><select id="f-budget" name="budget">
+                        <option value="">Select</option>
+                        <option>Below ₹50,000</option>
+                        <option>₹50,000–₹1 lakh</option>
+                        <option>₹1–₹3 lakh</option>
+                        <option>Above ₹3 lakh</option>
+                        <option>To be discussed</option>
+                      </select>
+                    </div>
+                  </div>
+                </fieldset>
+                <fieldset>
+                  <legend>Product categories of interest <small class="muted">(select any)</small></legend>
+                  <div class="checklist">
+                    <label class="check-pill"
+                      ><input type="checkbox" name="interests" value="Rate Displays" /><span>Rate Displays</span></label
+                    ><label class="check-pill"
+                      ><input type="checkbox" name="interests" value="Office Displays" /><span
+                        >Office Displays</span
+                      ></label
+                    ><label class="check-pill"
+                      ><input type="checkbox" name="interests" value="Gold Rate Displays" /><span
+                        >Gold Rate Displays</span
+                      ></label
+                    ><label class="check-pill"
+                      ><input type="checkbox" name="interests" value="Digital Clocks" /><span
+                        >Digital Clocks</span
+                      ></label
+                    ><label class="check-pill"
+                      ><input type="checkbox" name="interests" value="School &amp; College" /><span
+                        >School &amp; College</span
+                      ></label
+                    ><label class="check-pill"
+                      ><input type="checkbox" name="interests" value="Hospital &amp; Clinic" /><span
+                        >Hospital &amp; Clinic</span
+                      ></label
+                    >
+                  </div>
+                </fieldset>
+                <div class="form-fields">
+                  <div class="field full">
+                    <label for="f-why">Why would you like to partner with ABW?</label
+                    ><textarea id="f-why" name="why" required></textarea>
+                  </div>
+                </div>
+              </section>
+              <label class="consent"
+                ><input type="checkbox" name="consent" required /><span
+                  >I agree to ABW contacting me about this application. I understand that membership is subject to
+                  review. On approval, my business or individual name, role, city, PIN code, approved phone and WhatsApp
+                  number, and any approved public email and office address will appear in the public directory.</span
+                ></label
+              >
+              <div class="form-actions">
+                <a class="btn outline" href="club.html">Back to Pro Club</a
+                ><button class="btn" type="submit">Submit application</button>
+              </div>
+              <p id="form-message" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" aria-label="ABW Pro home"
+              ><img src="assets/abw-logo.png" alt="ABW — A Better World"
+            /></a>
+            <p>Thoughtful technology.<br />Dependable partnerships.<br />A better world.</p>
+            <div class="abw-social" role="group" aria-label="Social media previews">
+              <button type="button" data-social="Instagram" aria-label="Instagram preview" title="Instagram (preview)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4.2"></circle>
+                  <circle cx="17.4" cy="6.7" r=".55"></circle>
+                </svg></button
+              ><button type="button" data-social="LinkedIn" aria-label="LinkedIn preview" title="LinkedIn (preview)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M3 8h4v13H3zm6 0h4v1.8c2-3.4 8-3 8 2.9V21h-4v-7c0-3.6-4-3.6-4 0v7H9z"
+                  ></path>
+                  <circle cx="5" cy="4.5" r="1.5"></circle>
+                </svg></button
+              ><button type="button" data-social="YouTube" aria-label="YouTube preview" title="YouTube (preview)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="1.6" y="5" width="20.8" height="14" rx="4"></rect>
+                  <path d="M10 9v6l5-3z" fill="currentColor" stroke="none"></path>
+                </svg></button
+              ><button type="button" data-social="Facebook" aria-label="Facebook preview" title="Facebook (preview)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M14 22v-9h3l.6-3.6H14V7c0-1.1.5-1.6 1.8-1.6H18V2.2C17 2 16 2 15 2c-3.4 0-5.2 2-5.2 5v2.4H7V13h2.8v9z"
+                  ></path>
+                </svg></button
+              ><span role="status"></span>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Discover ABW</h4>
+            <a href="company.html">Our company</a><a href="catalogue.html">Product catalogue</a
+            ><a href="contact.html">Contact us</a>
+          </div>
+          <div class="footer-col">
+            <h4>Our network</h4>
+            <a href="club.html">ABW Pro Club</a><a href="apply.html">Become a partner</a
+            ><a href="partners.html">Find a partner</a>
+          </div>
+          <div class="footer-col">
+            <h4>Our promise</h4>
+            <p class="fine">Simplifying Tech.<br />Building Trust.</p>
+            <p class="fine" style="margin-top: 15px">Mumbai, India<br />English</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 ABW · A trading name of AB World.</span><span>Sample details for review</span>
+        </div>
+      </div>
+    </footer>
+    <button id="up" aria-label="Back to top" hidden></button>
+    <script src="js/site.js"></script>
+  </body>
+</html>
